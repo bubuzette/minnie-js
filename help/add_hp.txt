@@ -1,0 +1,3 @@
+> *O comando `m!addVida NOME 1 100` adiciona, na luta com o nome `NOME`, 100 de vida pro primeiro lutador. Cê pode fazer uma conta no meio, por exemplo, `m!addVida luta 1 1+1` adiciona 2 de vida pro primeiro lutador da luta com nome `luta`, porque caso tu não saiba, 1+1 é 2. Aliás, cê não precisa colocar sempre o número pra dizer qual lutador é. Se o lutador é o `JorgeMaia`, cê pode dar `m!addVida nomeluta jorge 100` pra dar 100 de vida pra ele na luta `nomeluta`.*
+
+> *Tá procurando um comando que adiciona força? É a mesma lógica que esse, só que `m!addForca`. Ou talvez, esteja procurando um comando que adiciona dano ou resis, então dá um `m!ajuda setResis`.*

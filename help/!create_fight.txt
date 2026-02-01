@@ -1,0 +1,5 @@
+> *O comando `m!criarLuta NOME Carlos 100 🍒 200 ⚡` cria uma luta chamada `NOME`, com um lutador chamado Carlos, com `100` de vida e `200` de força, onde `🍒` é o emoji da vida e `⚡` o emoji da força. Tem como adicionar dano e resistência; assim seria `Carlos 100 🍒 200 ⚡ 10% 💔 20% 🎤`, para 10% de dano (💔) e 20% de resis (🎤). 'E se eu não quiser botar dano e só resis?', bota 0 de dano então que eu não vou mostrar com o `m!mostrarLuta`.*
+
+> *"Mas Minnie, uma luta tem vários lutadores". Eu sei. EU SEI DE TUDO!!! Por isso, pra fazer luta com mais lutadores, cê separa com `" | "`.*
+
+> *`m!criarLuta NOME Carlos 100 🍒 200 ⚡ 10% 💔 20% 🎤 | Jorge 200 🌷 100 💪`. Quer ver isso mais rápido? Dá um `m!ajuda lutaFormato`.*

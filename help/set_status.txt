@@ -1,0 +1,1 @@
+> *Para `lvl_forca` e `lvl_vel`, coloca "C" para comum, "E" para elevado, "I" para incomum, "S" para superior e "SH" para sobrehumano. Para `controle`, coloca "R" pra ruim, "M" pra médio, "B" pra bom.*

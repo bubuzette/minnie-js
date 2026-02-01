@@ -1,0 +1,27 @@
+**╭─・୨Card do usuário !! ୧  ────────╮
+📚 - *No card estão as informações pessoais do player, servindo mais para o RP do que para batalhas.*
+╰──── • ◈ • ──────────────── •**
+
+**╭︰꒰💫・`1-Nome` :** {{NAME}}
+**│୨୧︰🌹・`2-Idade` :** {{AGE}}
+**╰︰꒰☕・`3-Gênero` :** {{GENDER}}
+
+**⊱⋅ ────── ❴ • 🌀 • ❵ ────── ⋅⊰**
+
+**╭︰꒰🏈・`4-Code-nome` :** {{CODENAME}}
+**│୨୧︰🎵・`5-Música-tema` :** {{SONG}}
+**╰︰꒰🌺・`6-Parentes` :** {{FAMILY}}
+
+**⊱⋅ ────── ❴ • 🌀 • ❵ ────── ⋅⊰**
+
+**╭︰꒰🔰・`7-Rank` :** {{RANK}}
+**│୨୧︰❄️・`8-Individualidade` :** {{QUIRK}}
+**╰︰꒰🎴・`9-Clã` :** {{CLAN}}
+
+**⊱⋅ ────── ❴ • 🌀 • ❵ ────── ⋅⊰**
+
+**╭︰꒰🏓・`A-Emprego` :** {{JOB}}
+**│୨୧︰🎳・`B-Objetivo` :** {{OBJECTIVE}}
+**╰︰꒰🎸・`C-Aparencia` :**
+
+**⊱⋅ ────── ❴ • 🌀 • ❵ ────── ⋅⊰**

@@ -1,0 +1,3 @@
+> *O comando `m!mostrarLuta X` mostra a luta com o nome X.*
+
+> *Quer um comando pra ver a lista de todas as lutas? Vê o `m!ajuda mostrarLutas`.*

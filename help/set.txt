@@ -1,0 +1,5 @@
+> *O comando `m!set X Y` adiciona Y ao status X. Os status são: `vida, forca, energia, pts, habs, slots, lvl_forca, lvl_vel, controle`. Para os status que são números, Y é o número que vai ser somado à eles. Para diminuir os status, é só você colocar o Y negativo. Tipo, se tu der `m!set vida 100` vai aumentar 100 de vida, já `m!set vida -100` vai tirar 100 de vida.*
+
+> *Para `lvl_forca` e `lvl_vel`, coloca "C" para comum, "E" para elevado, "I" para incomum, "S" para superior e "SH" para sobrehumano. Para `controle`, coloca "R" pra ruim, "M" pra médio, "B" pra bom. Quer um acesso melhor a essa tabelinha? Dá `m!ajuda setStatus`.*
+
+> *Tá procurando outra coisa? Provavelmente é o card. Dá um `m!ajuda card`.*

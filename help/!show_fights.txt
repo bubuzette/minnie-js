@@ -1,0 +1,3 @@
+> *O comando `m!mostrarLutas` mostra todas as lutas que tão rolando.*
+
+> *Quer um comando pra ver uma luta em específico? Olha o `m!ajuda mostrarLuta`.*

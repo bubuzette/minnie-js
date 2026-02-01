@@ -1,0 +1,1 @@
+> *O comando `m!formatarLuta TABELINHA` formata a tabelinha que eu faço, deixando no formato correto para eu criar com o `m!criarLuta`.*

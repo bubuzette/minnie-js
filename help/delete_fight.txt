@@ -1,0 +1,1 @@
+> *O comando `m!apagarLuta NOME` apaga a luta com o nome `NOME`. Se cê tiver procurando por um comando que deixe a luta prontinha pra cê criar ela de novo, usa `m!ajuda formatarLuta`.*

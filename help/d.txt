@@ -1,0 +1,3 @@
+> *O comando `m!d N` dá um resultado de 1 até N. Ou seja, se você meter um `m!d 20` ele vai rolar um dado de 20 lados e dar o resultado.*
+
+> *Se você quer rolar vários dados de uma vez e não sabe como, use `m!ajuda rolls`.*

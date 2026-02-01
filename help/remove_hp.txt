@@ -1,0 +1,1 @@
+> *O comando `m!removerVida NOME 1 100` tira 100 de vida do primeiro lutador da luta com o nome `NOME`. É a mesma coisa do `addVida`, então recomendo dar um `m!ajuda addVida`.*

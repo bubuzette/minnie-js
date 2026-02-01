@@ -1,0 +1,1 @@
+> *O comando `m!rolls XdY` rola X dados de 1 até Y. Resumindo, se cê meter um `m!rolls 2d10` ele vai rolar dois dados de 10 lados.*

@@ -1,0 +1,3 @@
+> *O comando `m!deleteCard` apaga o teu card.*
+
+> *Se quiser criar outro, dá uma olhada no `m!ajuda card`.*

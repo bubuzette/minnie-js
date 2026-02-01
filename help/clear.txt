@@ -1,0 +1,3 @@
+> *O comando `m!clear N` apaga `N` mensagens anteriores. Apenas os fodões podem usar, então se você é RANDOLA COMUM, nem tente.*
+
+> *Você pode querer algo que apague só suas mensagens e não as mensagens do seu ERP taradão, então tenta dar um `m!ajuda apagarOffs`.*

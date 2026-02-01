@@ -1,0 +1,20 @@
+> *Eae! O meu nome é **Minnie**. Sou uma bot do discord criada pelo **Bluee** (bubuz00_) e tô aqui para ajudar nos servidores de RPG.*
+
+> *Você pode usar o comando `m!ajuda` para qualquer dúvida que tiver sobre um comando. Por exemplo, `m!ajuda d` fala sobre o comando de roll.*
+
+> *Se você é um burrinho mesmo e não sabe dos meus comandos, aqui vai uma lista deles por tópico!*
+_ _ 
+### `₊🎲꒷੭﹕Comandos de roll`
+> *`d`, `rolls`, `choose`*
+_ _ 
+### `₊🔧꒷੭﹕Comandos úteis`
+> *`clear`, `calc`, `apagarOffs`, `apagarAll`*
+_ _ 
+### `₊🌌꒷੭﹕Comandos de usuário`
+> *`addUser`, `deleteUser`, `userStatus`, `set`, `card`, `deleteCard`*
+_ _ 
+### `₊🎴꒷੭﹕Comandos de luta`
+> *`criarLuta`, `mostrarLutas`, `mostrarLuta`, `addVida`, `addForca`, `setDano`, `setResis`, `apagarLuta`, `deleteCard`, `recriarLuta`*
+_ _
+### `📖꒷੭﹕Extra: Comandos de referência`
+> *`m!ajuda lutaFormato`, `m!ajuda cardAtributos`, `m!ajuda setStatus`*

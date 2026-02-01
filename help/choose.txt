@@ -1,0 +1,3 @@
+> *O comando `m!choose X, Y, Z.` escolhe um item entre `X`, `Y` e `Z`. Se cê der `m!choose Fulano, Ciclano, Carlos.` ele escolhe uma frase entre `Fulano`, `Ciclano` e `Carlos.`.*
+
+> *Se estiver procurando comandos de dado e não sabe como rolar, dá um `m!ajuda d`.*

@@ -1,0 +1,3 @@
+> *O comando `m!setDano NOME 1 100` adiciona, na luta com o nome `NOME`, 100 de dano. Isso não muda nada na real, só fica explícito na luta o buff de dano que o cara tem. Quando cê for usar o `m!removerVida`, só bota tipo `m!removerVida NOME 1 100+10%`. Nesse caso, na luta com nome `NOME`, eu ia tirar do primeiro lutador 100 de dano + o seu buff de 10% de dano.*
+
+> *Tirando esses detalhezinhos, é a mesma coisa do `m!setResis`. Pra saber mais usa `m!ajuda setResis`.*

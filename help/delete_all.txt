@@ -1,0 +1,1 @@
+> *O comando `m!apagarAll X` apaga X mensagens anteriores __de qualquer usuário__. Ele faz a mesma coisa do `apagarOffs` (inclusive cê pode ver dando um `m!ajuda apagarOffs`), só que ao invés de ser só suas mensagens, apaga as dos seus amiguinhos também, enquanto mantém o RP (mensagens de bots do tupper) intacto.*

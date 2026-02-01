@@ -1,0 +1,21 @@
+**╭─・୨ Status de usuário !! ୧  ────────╮
+📚 - *Os status de usuário são seus atributos de batalha, como sua quantidade de Vida, energia, força e etc*
+╰──── • ◈ • ──────────────── •**
+
+**╭︰꒰❤️・Vida :** {{HP}}
+**│୨୧︰💥・Dano máximo :** {{MAX_DAMAGE}}
+**╰︰꒰💪🏻・Poder :** {{STR}}
+
+**⊱⋅ ────── ❴ • 🌀 • ❵ ────── ⋅⊰**
+
+**╭︰꒰📷・Reputação :** {{REPUTATION}}
+**│୨୧︰💫・Técnica :** {{TECHNIQUE}}
+**╰︰꒰💨・Combate :** {{COMBAT}}
+
+**⊱⋅ ────── ❴ • 🌀 • ❵ ────── ⋅⊰**
+
+**╭︰꒰🗡️・Estilo de luta :** {{FIGHT_STYLE}}
+**│୨୧︰✨・Numero de habs :** {{HABS}}
+**╰︰꒰🌺・Slots extras :** {{SLOTS}}
+
+**⊱⋅ ────── ❴ • 🌀 • ❵ ────── ⋅⊰**

@@ -1,0 +1,3 @@
+> *O comando `m!status` mostra as informações do personagem vinculado à sua conta. Pra entender melhor isso de vinculado, ou se quiser na verdade saber como registra alguém, dá um `m!ajuda addUser`.*
+
+> *Se tá procurando algo pra mudar os status de alguém, dá um `m!ajuda set`.*

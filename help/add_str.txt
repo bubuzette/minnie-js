@@ -1,0 +1,1 @@
+> *O comando `m!addForca NOME 1 100` faz o mesmo que `m!addVida NOME 1 100`, só que com a força. Olha o `m!ajuda addVida`.*

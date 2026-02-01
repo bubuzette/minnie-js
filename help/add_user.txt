@@ -1,0 +1,3 @@
+> *O comando `m!addUser` serve pra você registrar um usuário, vinculando a conta dele a um personagem. Assim que tu der o comando, começa uma conversinha comigo, onde eu pego informações do personagem. Depois de passar pelo processo de adicionar o usuário, é só usar `m!status` para ver as informações. Quando eu disse 'vinculando' ali, eu quis dizer que é como se eu te visse como o personagem que foi registrado. Sempre que eu ver seu rostinho lindo usando `m!status`, vou mostrar as coisas daquele personagem.*
+
+> *Tá procurando como faz pra __mudar__ teus status? Dá um `m!ajuda set`.*

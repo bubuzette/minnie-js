@@ -1,0 +1,3 @@
+> *O comando `m!setResis NOME 1 100` adiciona, na luta com o nome `NOME`, 100 de resistência. Toda vez que eu for tirar vida, eu vou considerar a resistência dele. Não precisa ser só número inteiro, como é o caso do `100`, pode ser `10%` também, ou qualquer porcentagem.*
+
+> *Se tá procurando jeito de aumentar dano, é a mesma lógica disso aqui, a diferença é que é `m!setDano NOME 1 100` e eu não vou adicionar o dano automaticamente, pra saber mais usa `m!ajuda setDano`.*

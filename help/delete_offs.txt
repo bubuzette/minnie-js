@@ -1,0 +1,3 @@
+> *O comando `m!apagarOffs X` apaga X mensagens anteriores __do usuário__. Não entendeu? É burrinho? Tia Mini vai explicar. Se você tá fazendo um RP, usando bots, e falando BOBAGEM enquanto o RP acontece, é só usar esse comando que ele vai apagar só tuas mensagens, deixando o resto ileso. Se cê meter um `m!apagarOffs 3` ele vai apagar tuas três últimas mensagens, não importando se tem sei lá quantas mensagens dos outros entre as tuas.*
+
+> *Quer ser do mal e apagar mensagens de todo mundo, mas ainda deixando o RP ileso? Dá um `m!ajuda apagarAll`.*

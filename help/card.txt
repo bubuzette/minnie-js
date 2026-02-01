@@ -1,0 +1,5 @@
+> *O comando `m!card X Y` altera o atributo X pra Y, sendo que esses dois são opcionais. Nesse comando dá pra você ver o seu card ou alterar um atributo, dois em um. Se você usar só `m!card`, vai aparecer o seu card (se você não tiver um, eu vou criar na hora). Se você usar `m!card name Carlinhos`, vai mudar seu nome no card para `Carlinhos`. Tem um monte de atributo que dá pra mudar, eles são:*
+
+> *"name", "idade", "genero", "codenome", "musica", "relacoes", "rank", "quirk", "dominio". Se quer acesso mais rápido pra esses caras, dá `m!ajuda cardAtributos`.*
+
+> *Quer dar fim no seu card? Dá um `m!ajuda deleteCard`.*

@@ -1,0 +1,3 @@
+> *O comando `m!calc CÁLCULO` faz eu falar o resultado do cálculo `CÁLCULO`.*
+
+> *Um `m!calc NUMERO+10%` vai somar o número `NUMERO` a 10% dele, por exemplo.*
